@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme{
+  --font-sans: "Kumbh Sans", sans-serif;
+}
+
+@theme inline{
+  --color-background:  var(--color-white);
+  --color-surface: var(--color-gray-100);
+  --color-text: var(--color-gray-950);
+  --color-text-muted: var(--color-gray-700);
+  --color-text-inverse: var(--color-white);
+  --color-border: var(--color-gray-400);
+
+  --color-primary: var(--color-purple-500);
+  --color-primary-hover: var(--color-purple-600);
+  --color-secondary: var(--color-gray-500);
+  --color-secondary-hover: var(--color-gray-600);
+}
+
+html,
+body {
+  @apply bg-white;
+}
+
+button{
+  @apply cursor-pointer;
+}
