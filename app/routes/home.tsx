@@ -11,10 +11,10 @@ type Tint = { color: string, percent: number }
 const variantsCount = [2, 5, 10, 20] as const
 
 export default function Home() {
-  const [inputText, setInputText] = useState("")
+  const [inputText, setInputText] = useState("#FD23AA")
   const [errMsg, setErrMsg] = useState("")
   const [tintsPerColor, setTintsPerColor] = useState<Array<Array<Tint>>>([])
-  const [selectedVariantsCount, setSelectedVariantsCount] = useState<typeof variantsCount[number]>(variantsCount[0])
+  const [selectedVariantsCount, setSelectedVariantsCount] = useState<typeof variantsCount[number]>(variantsCount[1])
 
   const generate = useCallback(() => {
     const colorText = inputText.toUpperCase().trim()
