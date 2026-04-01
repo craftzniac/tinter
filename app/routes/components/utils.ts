@@ -88,7 +88,7 @@ export function hexToRGBColor(hex: string, index: number): Result<RGBColor, Inva
   const redHex = hex[0] + hex[1]
   const greenHex = hex[2] + hex[3]
   const blueHex = hex[4] + hex[5]
-  console.log(`redHex:${redHex}, greenHex:${greenHex},  blueHex:${blueHex}`)
+  // console.log(`redHex:${redHex}, greenHex:${greenHex},  blueHex:${blueHex}`)
 
   if (
     (valRed = hexToBase10(redHex)).ok == false || (valGreen = hexToBase10(greenHex)).ok == false || (valBlue = hexToBase10(blueHex)).ok == false) {
@@ -101,7 +101,7 @@ export function hexToRGBColor(hex: string, index: number): Result<RGBColor, Inva
     b: valBlue.data
   }
 
-  console.log(rgbColor)
+  // console.log(rgbColor)
 
   return Ok(rgbColor)
 }

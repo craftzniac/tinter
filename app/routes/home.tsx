@@ -11,7 +11,7 @@ type Tint = { color: string, percent: number }
 const variantsCount = [2, 5, 10, 20] as const
 
 export default function Home() {
-  const [inputText, setInputText] = useState("#FD23AA")
+  const [inputText, setInputText] = useState("#FD23AA    #9810FA")
   const [errMsg, setErrMsg] = useState("")
   const [tintsPerColor, setTintsPerColor] = useState<Array<Array<Tint>>>([])
   const [selectedVariantsCount, setSelectedVariantsCount] = useState<typeof variantsCount[number]>(variantsCount[1])
